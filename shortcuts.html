@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Гарячі клавіші macOS — повна таблиця | MacСтарт</title>
+  <meta name="description" content="Повна таблиця гарячих клавіш macOS з відповідниками Windows: система, Finder, редагування, вікна, браузер і термінал. З пошуком і фільтрами.">
+  <meta name="theme-color" content="#fafafc">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/base.css?v=5">
+  <link rel="stylesheet" href="assets/css/components.css?v=5">
+  <link rel="stylesheet" href="assets/css/blocks.css?v=5">
+  <link rel="stylesheet" href="assets/css/pages.css?v=5">
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var saved = localStorage.getItem('macstart-theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="MacСтарт — на головну">
+        <span class="brand-mark" aria-hidden="true">⌘</span>
+        <span class="brand-name">MacСтарт</span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Основна навігація">
+        <a href="basics.html">Основи</a>
+        <a href="shortcuts.html" aria-current="page">Клавіші</a>
+        <a href="apps.html">Програми</a>
+        <a href="terminal.html">Термінал</a>
+        <a href="problems.html">Проблеми</a>
+        <a href="index.html#checklist">Чек-лист</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn search-btn" type="button" data-search-open aria-label="Пошук по сайту">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <span class="search-btn-text">Пошук</span>
+          <kbd class="kbd search-kbd">⌘K</kbd>
+        </button>
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Перемкнути тему" aria-pressed="false">
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn" type="button" data-nav-toggle aria-label="Відкрити меню" aria-expanded="false" aria-controls="primary-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Довідник</p>
+        <h1>Усі гарячі клавіші macOS</h1>
+        <p class="lead">
+          Фільтруйте за категорією або шукайте за дією. Комбінації працюють
+          у більшості програм, навіть якщо в конкретній програмі їх перевизначено.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="card reveal">
+          <h2 class="card-heading">Позначення клавіш</h2>
+          <p class="card-text">На клавіатурі Windows-розкладки Alt = Option, а Windows = Command.</p>
+          <ul class="legend">
+            <li><kbd class="kbd">⌘</kbd><span><b>Command</b></span></li>
+            <li><kbd class="kbd">⌥</kbd><span><b>Option</b> (Alt)</span></li>
+            <li><kbd class="kbd">⌃</kbd><span><b>Control</b></span></li>
+            <li><kbd class="kbd">⇧</kbd><span><b>Shift</b></span></li>
+            <li><kbd class="kbd">⌫</kbd><span><b>Delete</b></span></li>
+            <li><kbd class="kbd">⏎</kbd><span><b>Return</b></span></li>
+            <li><kbd class="kbd">⎋</kbd><span><b>Esc</b></span></li>
+          </ul>
+        </div>
+
+        <div class="filter-bar">
+          <div class="chips" role="group" aria-label="Категорії клавіш">
+            <button class="chip is-active" type="button" data-filter="all">Усі</button>
+            <button class="chip" type="button" data-filter="system">Система</button>
+            <button class="chip" type="button" data-filter="finder">Finder</button>
+            <button class="chip" type="button" data-filter="edit">Редагування</button>
+            <button class="chip" type="button" data-filter="windows">Вікна</button>
+            <button class="chip" type="button" data-filter="browser">Браузер</button>
+            <button class="chip" type="button" data-filter="terminal">Термінал</button>
+          </div>
+          <label class="filter-search filter-search--end">
+            <span class="sr-only">Пошук клавіш</span>
+            <input class="input" type="search" placeholder="Пошук: копіювати, кошик…" data-shortcut-search autocomplete="off">
+          </label>
+        </div>
+
+        <p class="result-count" data-result-count>Показано 52 з 52 комбінацій</p>
+
+        <div class="panel reveal">
+          <div class="panel-bar">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="panel-title">Усі комбінації — macOS</span>
+            <span class="panel-hint">82 комбінації</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+            <thead>
+              <tr>
+                <th scope="col">Дія</th>
+                <th scope="col">macOS</th>
+                <th scope="col">Windows</th>
+              </tr>
+            </thead>
+            <tbody data-shortcut-body>
+              <!-- Система -->
+              <tr data-cat="system"><td>Spotlight — пошук у системі</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">Space</kbd></span></td><td class="col-keys">Win</td></tr>
+              <tr data-cat="system"><td>Mission Control — усі вікна</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">↑</kbd></span></td><td class="col-keys">Win + Tab</td></tr>
+              <tr data-cat="system"><td>Перемкнути програму</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">Tab</kbd></span></td><td class="col-keys">Alt + Tab</td></tr>
+              <tr data-cat="system"><td>Завершити завислу програму</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌥</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">Esc</kbd></span></td><td class="col-keys">Ctrl + Shift + Esc</td></tr>
+              <tr data-cat="system"><td>Заблокувати екран</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">Q</kbd></span></td><td class="col-keys">Win + L</td></tr>
+              <tr data-cat="system"><td>Показати робочий стіл</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">F11</kbd></span></td><td class="col-keys">Win + D</td></tr>
+              <tr data-cat="system"><td>Сховати активну програму</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">H</kbd></span></td><td class="col-keys">—</td></tr>
+              <tr data-cat="system"><td>Сховати всі інші програми</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌥</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">H</kbd></span></td><td class="col-keys">—</td></tr>
+              <tr data-cat="system"><td>Скріншот усього екрана</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">3</kbd></span></td><td class="col-keys">PrtSc</td></tr>
+              <tr data-cat="system"><td>Скріншот області</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">4</kbd></span></td><td class="col-keys">Win + Shift + S</td></tr>
+              <tr data-cat="system"><td>Скріншот вікна</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">4</kbd>, <kbd class="kbd">Space</kbd></span></td><td class="col-keys">Alt + PrtSc</td></tr>
+              <tr data-cat="system"><td>Панель знімків і запису екрана</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">5</kbd></span></td><td class="col-keys">—</td></tr>
+              <tr data-cat="system"><td>Перемкнути розкладку</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">Space</kbd></span></td><td class="col-keys">Alt + Shift</td></tr>
+              <tr data-cat="system"><td>Емодзі та символи</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">Space</kbd></span></td><td class="col-keys">Win + .</td></tr>
+              <tr data-cat="system"><td>Спецможливості</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌥</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">F5</kbd></span></td><td class="col-keys">—</td></tr>
+              <tr data-cat="system"><td>Вийти з усіх програм і заблокувати</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">⌥</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">Q</kbd></span></td><td class="col-keys">—</td></tr>
+
+              <!-- Finder -->
+              <tr data-cat="finder"><td>Домівка користувача</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">⇧</kbd><kbd class="kbd">H</kbd></span></td><td class="col-keys">C:\Users\ім'я</td></tr>
+              <tr data-cat="finder"><td>Робочий стіл</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">⇧</kbd><kbd class="kbd">D</kbd></span></td><td class="col-keys">Win + D</td></tr>
+              <tr data-cat="finder"><td>Завантаження</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌥</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">L</kbd></span></td><td class="col-keys">—</td></tr>
+              <tr data-cat="finder"><td>Документи</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">⇧</kbd><kbd class="kbd">O</kbd></span></td><td class="col-keys">—</td></tr>
+              <tr data-cat="finder"><td>Програми</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">⇧</kbd><kbd class="kbd">A</kbd></span></td><td class="col-keys">—</td></tr>
+              <tr data-cat="finder"><td>Утиліти</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">⇧</kbd><kbd class="kbd">U</kbd></span></td><td class="col-keys">—</td></tr>
+              <tr data-cat="finder"><td>Комп'ютер / диски</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">⇧</kbd><kbd class="kbd">C</kbd></span></td><td class="col-keys">Цей компьютер</td></tr>
+              <tr data-cat="finder"><td>iCloud Drive</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">⇧</kbd><kbd class="kbd">I</kbd></span></td><td class="col-keys">OneDrive</td></tr>
+              <tr data-cat="finder"><td>Нова папка</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">N</kbd></span></td><td class="col-keys">Ctrl + Shift + N</td></tr>
+              <tr data-cat="finder"><td>Швидкий перегляд файлу</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">Space</kbd></span></td><td class="col-keys">Alt + P</td></tr>
+              <tr data-cat="finder"><td>Перейменувати</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⏎</kbd></span></td><td class="col-keys">F2</td></tr>
+              <tr data-cat="finder"><td>Показати приховані файли</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">.</kbd></span></td><td class="col-keys">—</td></tr>
+              <tr data-cat="finder"><td>Нова вкладка Finder</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">T</kbd></span></td><td class="col-keys">Ctrl + T</td></tr>
+              <tr data-cat="finder"><td>Нове вікно Finder</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">N</kbd></span></td><td class="col-keys">Ctrl + N</td></tr>
+              <tr data-cat="finder"><td>Скопіювати шлях до файлу</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌥</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">C</kbd></span></td><td class="col-keys">Ctrl + Shift + C</td></tr>
+              <tr data-cat="finder"><td>Інформація про файл</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">I</kbd></span></td><td class="col-keys">Alt + Enter</td></tr>
+              <tr data-cat="finder"><td>Пошук у папці</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">F</kbd></span></td><td class="col-keys">Ctrl + F</td></tr>
+              <tr data-cat="finder"><td>Перейти до папки за шляхом</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">G</kbd></span></td><td class="col-keys">Ctrl + L</td></tr>
+              <tr data-cat="finder"><td>Видалити в кошик</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">⌫</kbd></span></td><td class="col-keys">Delete</td></tr>
+              <tr data-cat="finder"><td>Видалити остаточно</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌥</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">⌫</kbd></span></td><td class="col-keys">Shift + Delete</td></tr>
+              <tr data-cat="finder"><td>Очистити кошик</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">⌫</kbd></span></td><td class="col-keys">—</td></tr>
+              <tr data-cat="finder"><td>Вигляд: значки / список / колонки / галерея</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">1</kbd>…<kbd class="kbd">4</kbd></span></td><td class="col-keys">—</td></tr>
+
+              <!-- Редагування -->
+              <tr data-cat="edit"><td>Копіювати</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">C</kbd></span></td><td class="col-keys">Ctrl + C</td></tr>
+              <tr data-cat="edit"><td>Вставити</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">V</kbd></span></td><td class="col-keys">Ctrl + V</td></tr>
+              <tr data-cat="edit"><td>Вирізати</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">X</kbd></span></td><td class="col-keys">Ctrl + X</td></tr>
+              <tr data-cat="edit"><td>Вставити без форматування</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌥</kbd><kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">V</kbd></span></td><td class="col-keys">Ctrl + Shift + V</td></tr>
+              <tr data-cat="edit"><td>Скасувати</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">Z</kbd></span></td><td class="col-keys">Ctrl + Z</td></tr>
+              <tr data-cat="edit"><td>Повторити</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">Z</kbd></span></td><td class="col-keys">Ctrl + Y</td></tr>
+              <tr data-cat="edit"><td>Виділити все</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">A</kbd></span></td><td class="col-keys">Ctrl + A</td></tr>
+              <tr data-cat="edit"><td>Зберегти</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">S</kbd></span></td><td class="col-keys">Ctrl + S</td></tr>
+              <tr data-cat="edit"><td>Зберегти як…</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">S</kbd></span></td><td class="col-keys">Ctrl + Shift + S</td></tr>
+              <tr data-cat="edit"><td>Друк</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">P</kbd></span></td><td class="col-keys">Ctrl + P</td></tr>
+              <tr data-cat="edit"><td>Пошук</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">F</kbd></span></td><td class="col-keys">Ctrl + F</td></tr>
+              <tr data-cat="edit"><td>Знайти наступне</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">G</kbd></span></td><td class="col-keys">F3</td></tr>
+              <tr data-cat="edit"><td>Видалити слово ліворуч</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌥</kbd><kbd class="kbd">⌫</kbd></span></td><td class="col-keys">Ctrl + Backspace</td></tr>
+              <tr data-cat="edit"><td>На початок / кінець рядка</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">←</kbd> / <kbd class="kbd">⌘</kbd><kbd class="kbd">→</kbd></span></td><td class="col-keys">Home / End</td></tr>
+              <tr data-cat="edit"><td>Видалити до кінця рядка</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">K</kbd></span></td><td class="col-keys">—</td></tr>
+
+              <!-- Вікна -->
+              <tr data-cat="windows"><td>Закрити вікно</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">W</kbd></span></td><td class="col-keys">Alt + F4</td></tr>
+              <tr data-cat="windows"><td>Завершити програму</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">Q</kbd></span></td><td class="col-keys">Alt + F4</td></tr>
+              <tr data-cat="windows"><td>Згорнути вікно</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">M</kbd></span></td><td class="col-keys">Win + ↓</td></tr>
+              <tr data-cat="windows"><td>Перемкнути вікна однієї програми</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">`</kbd></span></td><td class="col-keys">—</td></tr>
+              <tr data-cat="windows"><td>Повноекранний режим</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">F</kbd></span></td><td class="col-keys">F11</td></tr>
+              <tr data-cat="windows"><td>Вікна активної програми</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">↓</kbd></span></td><td class="col-keys">—</td></tr>
+              <tr data-cat="windows"><td>Перемкнути робочі столи</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">←</kbd> / <kbd class="kbd">⌃</kbd><kbd class="kbd">→</kbd></span></td><td class="col-keys">Ctrl + Win + ←</td></tr>
+              <tr data-cat="windows"><td>Показати / сховати Dock</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌥</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">D</kbd></span></td><td class="col-keys">—</td></tr>
+              <tr data-cat="windows"><td>Налаштування програми</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">,</kbd></span></td><td class="col-keys">—</td></tr>
+              <tr data-cat="windows"><td>Нове вікно</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">N</kbd></span></td><td class="col-keys">Ctrl + N</td></tr>
+
+              <!-- Браузер -->
+              <tr data-cat="browser"><td>Нова вкладка</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">T</kbd></span></td><td class="col-keys">Ctrl + T</td></tr>
+              <tr data-cat="browser"><td>Закрити вкладку</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">W</kbd></span></td><td class="col-keys">Ctrl + W</td></tr>
+              <tr data-cat="browser"><td>Відновити закриту вкладку</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">T</kbd></span></td><td class="col-keys">Ctrl + Shift + T</td></tr>
+              <tr data-cat="browser"><td>Адресний рядок</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">L</kbd></span></td><td class="col-keys">Ctrl + L</td></tr>
+              <tr data-cat="browser"><td>Оновити сторінку</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">R</kbd></span></td><td class="col-keys">F5</td></tr>
+              <tr data-cat="browser"><td>Назад / вперед</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">[</kbd> / <kbd class="kbd">⌘</kbd><kbd class="kbd">]</kbd></span></td><td class="col-keys">Alt + ← / →</td></tr>
+              <tr data-cat="browser"><td>Наступна вкладка</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">Tab</kbd></span></td><td class="col-keys">Ctrl + Tab</td></tr>
+              <tr data-cat="browser"><td>Пошук на сторінці</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">F</kbd></span></td><td class="col-keys">Ctrl + F</td></tr>
+              <tr data-cat="browser"><td>Масштаб сторінки</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌘</kbd><kbd class="kbd">+</kbd> / <kbd class="kbd">⌘</kbd><kbd class="kbd">−</kbd></span></td><td class="col-keys">Ctrl + + / −</td></tr>
+              <tr data-cat="browser"><td>Приватне вікно (Safari)</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">N</kbd></span></td><td class="col-keys">Ctrl + Shift + N</td></tr>
+              <tr data-cat="browser"><td>Режим читання (Safari)</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">R</kbd></span></td><td class="col-keys">—</td></tr>
+
+              <!-- Термінал -->
+              <tr data-cat="terminal"><td>Перервати процес</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">C</kbd></span></td><td class="col-keys">Ctrl + C</td></tr>
+              <tr data-cat="terminal"><td>Очистити екран</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">L</kbd></span></td><td class="col-keys">cls</td></tr>
+              <tr data-cat="terminal"><td>На початок / кінець рядка</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">A</kbd> / <kbd class="kbd">⌃</kbd><kbd class="kbd">E</kbd></span></td><td class="col-keys">Home / End</td></tr>
+              <tr data-cat="terminal"><td>Видалити до початку рядка</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">U</kbd></span></td><td class="col-keys">—</td></tr>
+              <tr data-cat="terminal"><td>Пошук в історії команд</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">R</kbd></span></td><td class="col-keys">F7</td></tr>
+              <tr data-cat="terminal"><td>Автодоповнення</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">Tab</kbd></span></td><td class="col-keys">Tab</td></tr>
+              <tr data-cat="terminal"><td>Відкрити теку у Finder</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">open .</kbd></span></td><td class="col-keys">explorer .</td></tr>
+              <tr data-cat="terminal"><td>Скасувати поточний ввід</td><td class="col-keys"><span class="cell-mac"><kbd class="kbd">⌃</kbd><kbd class="kbd">U</kbd></span></td><td class="col-keys">Esc</td></tr>
+            </tbody>
+          </table>
+          </div>
+        </div>
+
+        <div class="empty-state mt-2" data-empty-state hidden>
+          Нічого не знайдено. Спробуйте інший запит або категорію.
+        </div>
+
+        <div class="section-links reveal">
+          <a class="link-arrow" href="basics.html#gestures">
+            Жести трекпада: шість рухів замість миші
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg>
+          </a>
+          <a class="link-arrow" href="terminal.html">
+            Термінал без страху
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">⌘</span>
+            <span class="brand-name">MacСтарт</span>
+          </a>
+          <p class="muted">Незалежний довідник для тих, хто нещодавно перейшов з Windows на Mac. Без реклами й реєстрації.</p>
+        </div>
+        <div>
+          <h3>Розділи</h3>
+          <ul>
+            <li><a href="basics.html">Основи</a></li>
+            <li><a href="shortcuts.html">Гарячі клавіші</a></li>
+            <li><a href="apps.html">Програми</a></li>
+            <li><a href="terminal.html">Термінал</a></li>
+            <li><a href="problems.html">Типові проблеми</a></li>
+            <li><a href="index.html#checklist">Чек-лист</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Офіційно</h3>
+          <ul>
+            <li><a href="https://support.apple.com/uk-ua" target="_blank" rel="noopener">Підтримка Apple</a></li>
+            <li><a href="https://www.apple.com/uk/macos/" target="_blank" rel="noopener">Що нового в macOS</a></li>
+            <li><a href="https://support.apple.com/uk-ua/guide/mac-help/welcome/mac" target="_blank" rel="noopener">Довідка macOS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> MacСтарт. Не пов'язаний з Apple Inc.</p>
+        <p class="footer-updated">Оновлено 21.11.2026 · macOS 14–26</p>
+        <p>Зроблено з ❤️ для новачків</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search-modal" data-search-modal hidden>
+    <div class="search-backdrop" data-search-close></div>
+    <div class="search-panel" role="dialog" aria-modal="true" aria-label="Пошук по сайту">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <label class="sr-only" for="search-input">Пошук по сайту</label>
+        <input id="search-input" type="search" placeholder="Клавіші, Finder, програми…" autocomplete="off" spellcheck="false" data-search-input>
+        <kbd class="kbd">Esc</kbd>
+      </div>
+      <ul class="search-results" data-search-results></ul>
+      <div class="search-hint">
+        <span><kbd class="kbd">↑</kbd><kbd class="kbd">↓</kbd> навігація</span>
+        <span><kbd class="kbd">Enter</kbd> відкрити</span>
+        <span><kbd class="kbd">Esc</kbd> закрити</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <script src="assets/js/search-data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

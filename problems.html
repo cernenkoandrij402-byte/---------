@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Типові проблеми на Mac — рішення | MacСтарт</title>
+  <meta name="description" content="Що робити, якщо .exe не відкривається, програма зависла, не працює правий клік або трекпад прокручує навпаки. Практичні рішення для новачків.">
+  <meta name="theme-color" content="#fafafc">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/base.css?v=5">
+  <link rel="stylesheet" href="assets/css/components.css?v=5">
+  <link rel="stylesheet" href="assets/css/blocks.css?v=5">
+  <link rel="stylesheet" href="assets/css/pages.css?v=5">
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var saved = localStorage.getItem('macstart-theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="MacСтарт — на головну">
+        <span class="brand-mark" aria-hidden="true">⌘</span>
+        <span class="brand-name">MacСтарт</span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Основна навігація">
+        <a href="basics.html">Основи</a>
+        <a href="shortcuts.html">Клавіші</a>
+        <a href="apps.html">Програми</a>
+        <a href="terminal.html">Термінал</a>
+        <a href="problems.html" aria-current="page">Проблеми</a>
+        <a href="index.html#checklist">Чек-лист</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn search-btn" type="button" data-search-open aria-label="Пошук по сайту">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <span class="search-btn-text">Пошук</span>
+          <kbd class="kbd search-kbd">⌘K</kbd>
+        </button>
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Перемкнути тему" aria-pressed="false">
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn" type="button" data-nav-toggle aria-label="Відкрити меню" aria-expanded="false" aria-controls="primary-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Довідка</p>
+        <h1>Типові проблеми й що з ними робити</h1>
+        <p class="lead">
+          Зібрали ситуації, у які потрапляє майже кожен, хто перейшов з Windows.
+          Відкрийте потрібний пункт — рішення вже всередині.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="faq">
+          <details open>
+            <summary>«Неможливо відкрити, бо Apple не може перевірити програму на наявність шкідливого ПЗ»</summary>
+            <div class="details-body">
+              <p>Це Gatekeeper — система безпеки macOS. Вона блокує програми від розробників, яких Apple не перевірила. Якщо ви впевнені в джерелі:</p>
+              <p>1. Відкрийте «Системні налаштування» → «Конфіденційність і безпека».<br>
+              2. Прокрутіть донизу до повідомлення про заблоковану програму.<br>
+              3. Натисніть «Все одно відкрити» й підтвердіть паролем.</p>
+              <p>На macOS 15+ той самий пункт може називатися «Відкрити все одно». Якщо кнопки немає — спробуйте відкрити програму ще раз, після чого вона з'явиться.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Файл .exe не запускається</summary>
+            <div class="details-body">
+              <p>macOS не запускає Windows-програми напряму. Варіанти:</p>
+              <p><strong>1.</strong> Знайти Mac-версію на сайті розробника — часто вона вже є.<br>
+              <strong>2.</strong> Підібрати аналог у <a href="apps.html">добірці програм</a>.<br>
+              <strong>3.</strong> Використати віртуальну машину (Parallels, VMware Fusion, UTM) або CrossOver.</p>
+              <p>Не намагайтеся «відкрити .exe через архів» — це не працює.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Не працює другий клік або права кнопка миші</summary>
+            <div class="details-body">
+              <p>На трекпаді другий клік — це <strong>клік двома пальцями</strong> одночасно. Увімкніть його в «Системні налаштування» → «Трекпад» → «Додатково» (або «Клік»).</p>
+              <p>З мишею: якщо вона одна кнопка, другий клік — правий край або <kbd class="kbd">⌃</kbd> + клік. У налаштуваннях миші можна призначити праву кнопку.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Трекпад прокручує «навпаки»</summary>
+            <div class="details-body">
+              <p>Це «Природна прокрутка»: вміст рухається в напрямку руху пальців, як на смартфоні. Хто звик до Windows, спершу відчуває дискомфорт.</p>
+              <p>Вимкнути: «Системні налаштування» → «Трекпад» → «Прокрутка й масштабування» → зняти «Природна прокрутка». Але радимо дати собі 2–3 дні — потім здається логічнішим.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Закрив вікно, а програма все ще працює</summary>
+            <div class="details-body">
+              <p>Так і задумано. Червона кнопка закриває вікно, а програма залишається запущеною. Повністю вийти — <kbd class="kbd">⌘</kbd><kbd class="kbd">Q</kbd>.</p>
+              <p>Точка під іконкою в Dock означає, що програма працює. Це не помилка й не «зависання».</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Програма зависла і не реагує</summary>
+            <div class="details-body">
+              <p>Натисніть <kbd class="kbd">⌥</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">Esc</kbd> — відкриється вікно «Примусове завершення». Виберіть програму й натисніть «Завершити примусово».</p>
+              <p>Якщо не допомагає — затисніть кнопку живлення на 10 секунд, щоб перезавантажити Mac. Дані в більшості програм збережуться автоматично.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Не можу записати файли на диск NTFS</summary>
+            <div class="details-body">
+              <p>macOS вміє читати NTFS, але не писати. Варіанти: відформатувати диск у exFAT (втративши дані), використати хмарне сховище або встановити драйвер на кшталт MacFUSE + ntfs-3g.</p>
+              <p>Для флешок найзручніше — exFAT: він працює і на Mac, і на Windows без обмежень.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Де папка Library і приховані файли</summary>
+            <div class="details-body">
+              <p>Папка <code>~/Library</code> прихована. Показати приховані файли — <kbd class="kbd">⌘</kbd><kbd class="kbd">⇧</kbd><kbd class="kbd">.</kbd>. Повторне натискання ховає їх назад.</p>
+              <p>Швидкий перехід: відкрийте Finder, затисніть <kbd class="kbd">⌥</kbd> і відкрийте меню «Перехід» — у списку з'явиться «Бібліотека».</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Клавіатура від Windows: клавіші Win і Alt переплутані</summary>
+            <div class="details-body">
+              <p>На Windows-клавіатурі клавіша <strong>Alt</strong> відповідає <kbd class="kbd">⌥</kbd> Option, а <strong>Windows</strong> — <kbd class="kbd">⌘</kbd> Command. Тобто фізично вони міняються місцями відносно написів.</p>
+              <p>Звикнути можна за кілька днів. Якщо хочете повернути розкладку — скористайтеся Karabiner-Elements і перепризначте клавіші.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Не вистачає місця на диску</summary>
+            <div class="details-body">
+              <p>Apple menu → «Про цей Mac» → «Більше інформації» → «Накопичувач». Система покаже, що займає місце, і дасть кнопку керування.</p>
+              <p>Швидкі перемоги: очистіть «Завантаження», видаліть старі резервні копії iPhone в Finder, перевірте «Кошик» і кеші браузера. Для детального аналізу — безкоштовний GrandPerspective або DaisyDisk.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Як змінити програму за замовчуванням</summary>
+            <div class="details-body">
+              <p>Клікніть файл правою кнопкою (двома пальцями) → «Відкрити за допомогою» → виберіть програму. Щоб змінити для всіх таких файлів: «Інформація» (<kbd class="kbd">⌘</kbd><kbd class="kbd">I</kbd>) → «Відкривати за допомогою» → «Змінити все».</p>
+              <p>Для браузера за замовчуванням: «Системні налаштування» → «Робочий стіл і Dock» → «Браузер за замовчуванням».</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Як зробити скріншот і де він зберігається</summary>
+            <div class="details-body">
+              <p><kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">3</kbd> — весь екран, <kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">4</kbd> — область, <kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">5</kbd> — панель із записом екрана.</p>
+              <p>За замовчуванням файли зберігаються на «Робочому столі». Змінити місце можна в панелі <kbd class="kbd">⇧</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">5</kbd> → «Параметри».</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Забув пароль входу або Apple ID</summary>
+            <div class="details-body">
+              <p>Пароль користувача можна скинути через Recovery Mode: вимкніть Mac, затисніть кнопку живлення (на Apple Silicon) або <kbd class="kbd">⌘</kbd><kbd class="kbd">R</kbd> (на Intel), далі — «Утиліти» → «Скинути пароль».</p>
+              <p>Пароль Apple ID відновлюється на <a href="https://iforgot.apple.com" target="_blank" rel="noopener">iforgot.apple.com</a>. Якщо ввімкнено FileVault, без пароля дані не розшифрувати — це навмисно.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Mac не бачить принтер або Bluetooth-пристрій</summary>
+            <div class="details-body">
+              <p>Принтер: «Системні налаштування» → «Принтери й сканери» → «Додати». Більшість сучасних моделей macOS знаходить автоматично.</p>
+              <p>Bluetooth: вимкніть і ввімкніть модуль, перезавантажте пристрій. Якщо не допомагає — «Забути пристрій» і спаруйте заново.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="card card--center reveal">
+          <h2 class="card-heading card-heading--lg">Не знайшли свою проблему?</h2>
+          <p class="card-text">
+            Скористайтеся пошуком по сайту (<kbd class="kbd">⌘</kbd><kbd class="kbd">K</kbd>),
+            перегляньте <a href="shortcuts.html">таблицю клавіш</a> або офіційну
+            <a href="https://support.apple.com/uk-ua" target="_blank" rel="noopener">підтримку Apple</a>.
+          </p>
+        </div>
+
+        <div class="section-links reveal">
+          <a class="link-arrow" href="basics.html">
+            Основи: відповідності Windows → Mac і словник термінів
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg>
+          </a>
+          <a class="link-arrow" href="terminal.html">
+            Термінал: що робити, якщо команда не працює
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">⌘</span>
+            <span class="brand-name">MacСтарт</span>
+          </a>
+          <p class="muted">Незалежний довідник для тих, хто нещодавно перейшов з Windows на Mac. Без реклами й реєстрації.</p>
+        </div>
+        <div>
+          <h3>Розділи</h3>
+          <ul>
+            <li><a href="basics.html">Основи</a></li>
+            <li><a href="shortcuts.html">Гарячі клавіші</a></li>
+            <li><a href="apps.html">Програми</a></li>
+            <li><a href="terminal.html">Термінал</a></li>
+            <li><a href="problems.html">Типові проблеми</a></li>
+            <li><a href="index.html#checklist">Чек-лист</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Офіційно</h3>
+          <ul>
+            <li><a href="https://support.apple.com/uk-ua" target="_blank" rel="noopener">Підтримка Apple</a></li>
+            <li><a href="https://www.apple.com/uk/macos/" target="_blank" rel="noopener">Що нового в macOS</a></li>
+            <li><a href="https://support.apple.com/uk-ua/guide/mac-help/welcome/mac" target="_blank" rel="noopener">Довідка macOS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> MacСтарт. Не пов'язаний з Apple Inc.</p>
+        <p class="footer-updated">Оновлено 21.11.2026 · macOS 14–26</p>
+        <p>Зроблено з ❤️ для новачків</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search-modal" data-search-modal hidden>
+    <div class="search-backdrop" data-search-close></div>
+    <div class="search-panel" role="dialog" aria-modal="true" aria-label="Пошук по сайту">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <label class="sr-only" for="search-input">Пошук по сайту</label>
+        <input id="search-input" type="search" placeholder="Клавіші, Finder, програми…" autocomplete="off" spellcheck="false" data-search-input>
+        <kbd class="kbd">Esc</kbd>
+      </div>
+      <ul class="search-results" data-search-results></ul>
+      <div class="search-hint">
+        <span><kbd class="kbd">↑</kbd><kbd class="kbd">↓</kbd> навігація</span>
+        <span><kbd class="kbd">Enter</kbd> відкрити</span>
+        <span><kbd class="kbd">Esc</kbd> закрити</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <script src="assets/js/search-data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
