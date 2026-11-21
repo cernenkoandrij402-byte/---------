@@ -104,3 +104,4 @@ python3 -m http.server 8000
 - JSON-LD `FAQPage` для rich snippets.
 - `sitemap.xml`, `robots.txt`, OG-зображення.
 - Аналітика без cookie (Plausible / Umami).
+# ---------
