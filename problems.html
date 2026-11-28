@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Типові проблеми на Mac — рішення | MacСтарт</title>
-  <meta name="description" content="Що робити, якщо .exe не відкривається, програма зависла, не працює правий клік або трекпад прокручує навпаки. Практичні рішення для новачків.">
+  <title>Проблеми на Mac: примусове завершення програм і рішення | MacСтарт</title>
+  <meta name="description" content="Як примусово закрити програму на Mac, повністю вийти з неї та що робити, якщо завис весь Mac. Плюс рішення для .exe, Gatekeeper, NTFS, трекпада й пароля.">
   <meta name="theme-color" content="#fafafc">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/base.css?v=5">
-  <link rel="stylesheet" href="assets/css/components.css?v=5">
-  <link rel="stylesheet" href="assets/css/blocks.css?v=5">
-  <link rel="stylesheet" href="assets/css/pages.css?v=5">
+  <link rel="stylesheet" href="assets/css/base.css?v=6">
+  <link rel="stylesheet" href="assets/css/components.css?v=6">
+  <link rel="stylesheet" href="assets/css/blocks.css?v=6">
+  <link rel="stylesheet" href="assets/css/pages.css?v=6">
   <script>
     (function () {
       document.documentElement.classList.add('js');
@@ -72,16 +72,274 @@
     <section class="page-hero">
       <div class="container">
         <p class="eyebrow">Довідка</p>
-        <h1>Типові проблеми й що з ними робити</h1>
+        <h1>Проблеми на Mac і що з ними робити</h1>
         <p class="lead">
-          Зібрали ситуації, у які потрапляє майже кожен, хто перейшов з Windows.
-          Відкрийте потрібний пункт — рішення вже всередині.
+          Від примусового завершення програм до дисків NTFS: зібрали ситуації,
+          у які потрапляє майже кожен, хто перейшов з Windows.
         </p>
+        <div class="page-meta">
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg>
+            Оновлено 28 листопада 2026
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8"></path></svg>
+            macOS 14–26
+          </span>
+        </div>
       </div>
     </section>
 
-    <section class="section section--tight">
+    <!-- ======================== QUIT / FORCE QUIT ======================= -->
+    <section class="section section--tight" id="quit-apps">
       <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow__num">01</span> Програми</p>
+          <h2 class="section-title">Закрити вікно, вийти чи примусово завершити</h2>
+          <p class="lead">
+            На Mac червона кнопка закриває лише вікно, а не програму. Ось чотири різні дії
+            та шість способів завершити програму, яка не реагує.
+          </p>
+        </div>
+
+        <div class="compare-grid reveal">
+          <article class="compare-item">
+            <div class="compare-top">
+              <span class="compare-name">Закрити вікно</span>
+              <span class="compare-keys"><kbd class="kbd">⌘</kbd><kbd class="kbd">W</kbd></span>
+            </div>
+            <p class="compare-how">Або червона кнопка у лівому верхньому куті вікна.</p>
+            <p class="compare-result">Вікно зникає, програма працює далі.</p>
+          </article>
+
+          <article class="compare-item">
+            <div class="compare-top">
+              <span class="compare-name">Вийти з програми</span>
+              <span class="compare-keys"><kbd class="kbd">⌘</kbd><kbd class="kbd">Q</kbd></span>
+            </div>
+            <p class="compare-how">Або меню програми → «Завершити».</p>
+            <p class="compare-result">Програма повністю закривається й звільняє памʼять.</p>
+          </article>
+
+          <article class="compare-item">
+            <div class="compare-top">
+              <span class="compare-name">Сховати програму</span>
+              <span class="compare-keys"><kbd class="kbd">⌘</kbd><kbd class="kbd">H</kbd></span>
+            </div>
+            <p class="compare-how">Програма не завершується.</p>
+            <p class="compare-result">Зникає з екрана, але працює у фоні.</p>
+          </article>
+
+          <article class="compare-item compare-item--warn">
+            <div class="compare-top">
+              <span class="compare-name">Примусово завершити</span>
+              <span class="compare-keys"><kbd class="kbd">⌥</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">Esc</kbd></span>
+            </div>
+            <p class="compare-how">Крайній захід, коли програма не реагує.</p>
+            <p class="compare-result">Аварійне закриття: незбережені зміни можуть зникнути.</p>
+          </article>
+        </div>
+
+        <div class="callout reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 8h.01M11 12h1v4h1"></path>
+          </svg>
+          <p>
+            <strong>Червона кнопка ≠ вихід.</strong>
+            Точка під іконкою в Dock означає, що програма запущена. Якщо вона не потрібна —
+            натисніть <kbd class="kbd">⌘</kbd><kbd class="kbd">Q</kbd>. Якщо не реагує —
+            переходьте до примусового завершення.
+          </p>
+        </div>
+
+        <div class="grid grid-3 mt-3">
+          <article class="card reveal">
+            <p class="method-tag">Спосіб 1 · найшвидший</p>
+            <h3><kbd class="kbd">⌥</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">Esc</kbd></h3>
+            <p class="card-text">Системне вікно «Примусове завершення». Працює, навіть якщо програма зайняла весь екран.</p>
+            <ol class="mini-steps">
+              <li>Натисніть комбінацію.</li>
+              <li>Виберіть програму зі списку.</li>
+              <li>Натисніть «Завершити примусово».</li>
+            </ol>
+          </article>
+
+          <article class="card reveal">
+            <p class="method-tag">Спосіб 2 · з меню</p>
+            <h3>Меню Apple</h3>
+            <p class="card-text">Якщо клавіатура не реагує або ви не памʼятаєте комбінацію.</p>
+            <ol class="mini-steps">
+              <li>Клікніть по меню Apple у лівому верхньому куті.</li>
+              <li>Виберіть «Примусово завершити…».</li>
+              <li>Виберіть програму → «Завершити примусово».</li>
+            </ol>
+          </article>
+
+          <article class="card reveal">
+            <p class="method-tag">Спосіб 3 · з Dock</p>
+            <h3>Правий клік по іконці</h3>
+            <p class="card-text">Найшвидше, якщо програма видна в Dock, але її вікно не відкривається.</p>
+            <ol class="mini-steps">
+              <li>Клікніть по іконці двома пальцями.</li>
+              <li>Затисніть <kbd class="kbd">⌥</kbd> — пункт «Завершити» стане «Примусово завершити».</li>
+              <li>Підтвердьте завершення.</li>
+            </ol>
+          </article>
+
+          <article class="card reveal">
+            <p class="method-tag">Спосіб 4 · якщо не видно</p>
+            <h3>Моніторинг системи</h3>
+            <p class="card-text">Показує всі процеси, навіть фонові. Відкрийте через Spotlight: <kbd class="kbd">⌘</kbd><kbd class="kbd">Space</kbd> → «Моніторинг системи».</p>
+            <ol class="mini-steps">
+              <li>Знайдіть програму у вкладці «Процесор».</li>
+              <li>Виберіть її одним кліком.</li>
+              <li>Натисніть кнопку «Стоп» (×) угорі → «Завершити».</li>
+            </ol>
+          </article>
+
+          <article class="card reveal">
+            <p class="method-tag">Окремий випадок</p>
+            <h3>Finder завис</h3>
+            <p class="card-text">Finder можна перезапустити окремо: вікна закриються, але Mac не перезавантажиться.</p>
+            <ol class="mini-steps">
+              <li>Затисніть <kbd class="kbd">⌥</kbd> і клікніть по іконці Finder у Dock.</li>
+              <li>Виберіть «Перезапустити».</li>
+              <li>Або: <kbd class="kbd">⌥</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">Esc</kbd> → Finder → «Перезапустити».</li>
+            </ol>
+          </article>
+
+          <article class="card reveal">
+            <p class="method-tag">Для досвідчених</p>
+            <h3>Команда в Терміналі</h3>
+            <p class="card-text">Замініть «Safari» на назву програми з Dock. Якщо не впевнені — краще скористайтеся Моніторингом системи.</p>
+            <div class="code-block">
+              <button class="copy-btn" type="button" data-copy>Копіювати</button>
+              <pre><code>killall "Safari"</code></pre>
+            </div>
+          </article>
+        </div>
+
+        <div class="grid grid-3 mt-3">
+          <article class="card reveal">
+            <p class="method-tag">Після виходу</p>
+            <h3>Програма відкривається сама</h3>
+            <p class="card-text">Це не зависання, а «Обʼєкти входу» — програми, які macOS запускає під час входу в систему.</p>
+            <ol class="mini-steps">
+              <li>«Системні налаштування» → «Загальні» → «Обʼєкти входу».</li>
+              <li>Виберіть програму й натисніть «−», щоб прибрати її зі списку.</li>
+              <li>Перемикач поруч лише ховає програму, але не вимикає автозапуск.</li>
+            </ol>
+          </article>
+
+          <article class="card reveal">
+            <p class="method-tag">Видалення</p>
+            <h3>Як видалити програму</h3>
+            <p class="card-text">Окремої кнопки «Видалити» немає: програма — це файл у папці «Програми».</p>
+            <ol class="mini-steps">
+              <li>Finder → «Програми».</li>
+              <li>Перетягніть програму в Кошик або натисніть <kbd class="kbd">⌘</kbd><kbd class="kbd">⌫</kbd>.</li>
+              <li>Спорожніть Кошик: <kbd class="kbd">⌘</kbd><kbd class="kbd">⇧</kbd><kbd class="kbd">⌫</kbd>.</li>
+            </ol>
+            <p class="card-text">Деякі великі програми мають власний видаляч — шукайте його на сайті розробника.</p>
+          </article>
+
+          <article class="card reveal">
+            <p class="method-tag">Продуктивність</p>
+            <h3>Скільки програм тримати відкритими</h3>
+            <p class="card-text">macOS сама вивантажує неактивні програми з памʼяті, тому закривати все підряд не потрібно.</p>
+            <p class="card-text">Але важкі програми — Chrome із десятками вкладок, Photoshop, відеоредактори — краще закривати через <kbd class="kbd">⌘</kbd><kbd class="kbd">Q</kbd>: це економить батарею.</p>
+          </article>
+        </div>
+
+        <div class="callout callout--spaced reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 9v4m0 4h.01"></path>
+            <path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"></path>
+          </svg>
+          <p>
+            <strong>Не завершуйте примусово системні процеси.</strong>
+            У Моніторингу системи ви побачите <code>kernel_task</code>, <code>WindowServer</code> і
+            <code>launchd</code> — це частини macOS. Їхнє завершення призводить до зависання або
+            миттєвого перезавантаження. Примусове завершення — лише для звичайних програм, які не реагують.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= MAC IS FROZEN ========================== -->
+    <section class="section section--band" id="frozen-mac">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow__num">02</span> Якщо все зависло</p>
+          <h2 class="section-title">Mac не реагує: що робити по кроках</h2>
+          <p class="lead">
+            Не починайте з кнопки живлення. Спочатку — мʼякі способи, і лише потім аварійні.
+          </p>
+        </div>
+
+        <div class="steps">
+          <article class="step reveal">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Зачекайте 20–30 секунд</h3>
+            <p>Якщо ви щойно відкрили великий файл, підключили диск або запустили оновлення — дайте системі час. Не натискайте все підряд.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Завершіть програму</h3>
+            <p><kbd class="kbd">⌥</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">Esc</kbd> → виберіть ту, що не відповідає → «Завершити примусово». Якщо не реагує Finder — перезапустіть його окремо.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Перезавантажте через меню</h3>
+            <p>Якщо курсор рухається: меню Apple → «Перезавантажити…». Збережіть усе, що встигає зберегтися.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step-num" aria-hidden="true">4</span>
+            <h3>Аварійне вимкнення</h3>
+            <p>Якщо екран і курсор завмерли: затисніть кнопку живлення на 10 секунд. Це крайній захід — незбережені дані можуть зникнути.</p>
+          </article>
+        </div>
+
+        <div class="grid grid-3 mt-3">
+          <article class="card reveal">
+            <h3>Перевірте памʼять</h3>
+            <p class="card-text">Моніторинг системи → вкладка «Памʼять». Програма, яка зʼїдає гігабайти, — перший підозрюваний.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Звільніть місце на диску</h3>
+            <p class="card-text">Меню Apple → «Системні налаштування» → «Загальні» → «Накопичувач». Коли вільно менше 10%, Mac помітно гальмує.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Спробуйте безпечний режим</h3>
+            <p class="card-text">Якщо зависання повторюються: вимкніть Mac, затисніть живлення до появи параметрів запуску, виберіть диск, затисніть <kbd class="kbd">⇧</kbd> і натисніть «Продовжити в безпечному режимі».</p>
+          </article>
+        </div>
+
+        <div class="callout callout--spaced reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 9v4m0 4h.01"></path>
+            <path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"></path>
+          </svg>
+          <p>
+            <strong>Вимкнення кнопкою — не щоденна звичка.</strong>
+            Це аварійний захід, а не спосіб завершити роботу: можуть постраждати незбережені
+            файли й індекси Spotlight. Якщо Mac зависає регулярно — перевірте памʼять, диск
+            і оновлення macOS.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= FAQ ================================ -->
+    <section class="section section--tight" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow__num">03</span> Решта ситуацій</p>
+          <h2 class="section-title">Інші типові проблеми</h2>
+          <p class="lead">Короткі рішення для всього, що не стосується завершення програм.</p>
+        </div>
+
         <div class="faq">
           <details open>
             <summary>«Неможливо відкрити, бо Apple не може перевірити програму на наявність шкідливого ПЗ»</summary>
@@ -126,6 +384,7 @@
             <div class="details-body">
               <p>Так і задумано. Червона кнопка закриває вікно, а програма залишається запущеною. Повністю вийти — <kbd class="kbd">⌘</kbd><kbd class="kbd">Q</kbd>.</p>
               <p>Точка під іконкою в Dock означає, що програма працює. Це не помилка й не «зависання».</p>
+              <p>Якщо потрібно завершити програму примусово — див. <a href="#quit-apps">чотири способи вище</a>.</p>
             </div>
           </details>
 
@@ -133,7 +392,8 @@
             <summary>Програма зависла і не реагує</summary>
             <div class="details-body">
               <p>Натисніть <kbd class="kbd">⌥</kbd><kbd class="kbd">⌘</kbd><kbd class="kbd">Esc</kbd> — відкриється вікно «Примусове завершення». Виберіть програму й натисніть «Завершити примусово».</p>
-              <p>Якщо не допомагає — затисніть кнопку живлення на 10 секунд, щоб перезавантажити Mac. Дані в більшості програм збережуться автоматично.</p>
+              <p>Інші способи (меню Apple, Dock, Моніторинг системи, Термінал) — у розділі <a href="#quit-apps">«Закрити вікно, вийти чи примусово завершити»</a>.</p>
+              <p>Якщо не реагує весь Mac — переходьте до <a href="#frozen-mac">покрокового плану</a>. Аварійне вимкнення кнопкою живлення — крайній захід.</p>
             </div>
           </details>
 
@@ -257,7 +517,7 @@
       </div>
       <div class="footer-bottom">
         <p>© <span data-year>2026</span> MacСтарт. Не пов'язаний з Apple Inc.</p>
-        <p class="footer-updated">Оновлено 21.11.2026 · macOS 14–26</p>
+        <p class="footer-updated">Оновлено 28.11.2026 · macOS 14–26</p>
         <p>Зроблено з ❤️ для новачків</p>
       </div>
     </div>

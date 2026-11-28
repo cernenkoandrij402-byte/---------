@@ -41,8 +41,13 @@ window.MAC_SEARCH = [
   { title: '.exe не відкривається', desc: 'Що робити з Windows-програмами', url: 'problems.html', icon: '⚠', tags: 'exe windows програма не відкривається' },
   { title: 'Не працює правий клік', desc: 'Другий клік на трекпаді й миші', url: 'problems.html', icon: '🖱', tags: 'правий клік права кнопка трекпад миша' },
   { title: 'Прокрутка «навпаки»', desc: 'Як вимкнути природну прокрутку', url: 'problems.html', icon: '↕', tags: 'прокрутка трекпад навпаки scroll' },
-  { title: 'Вікно закрилося, програма працює', desc: 'Чому так і як вийти повністю', url: 'problems.html', icon: '✕', tags: 'закрити вікно програма працює quit' },
-  { title: 'Програма зависла', desc: 'Примусове завершення й перезавантаження', url: 'problems.html', icon: '⊗', tags: 'зависла програма примусове завершення' },
+  { title: 'Вікно закрилося, програма працює', desc: 'Закрити вікно ≠ вийти з програми', url: 'problems.html#quit-apps', icon: '✕', tags: 'закрити вікно програма працює quit command q' },
+  { title: 'Програма зависла', desc: 'Шість способів примусового завершення', url: 'problems.html#quit-apps', icon: '⊗', tags: 'зависла програма примусове завершення force quit' },
+  { title: 'Як примусово закрити програму', desc: '⌥⌘Esc, меню Apple, Dock, Моніторинг системи', url: 'problems.html#quit-apps', icon: '⚠', tags: 'примусово закрити завершити програму force quit option command esc killall' },
+  { title: 'Як повністю вийти з програми', desc: '⌘Q, меню програми або Dock', url: 'problems.html#quit-apps', icon: '⏻', tags: 'вийти програма quit command q закрити' },
+  { title: 'Перезапустити Finder', desc: 'Якщо Finder або робочий стіл завис', url: 'problems.html#quit-apps', icon: '🔄', tags: 'finder перезапустити завис робочий стіл relaunch' },
+  { title: 'Завис весь Mac', desc: 'Покроковий план: від ⌥⌘Esc до вимкнення', url: 'problems.html#frozen-mac', icon: '🧊', tags: 'завис mac не реагує перезавантаження вимкнення' },
+  { title: 'Безпечний режим macOS', desc: 'Якщо зависання повторюються', url: 'problems.html#frozen-mac', icon: '🛡', tags: 'безпечний режим safe mode зависання' },
   { title: 'NTFS-диск не записується', desc: 'Чому Mac читає, але не пише', url: 'problems.html', icon: '💾', tags: 'ntfs диск флешка запис exfat' },
   { title: 'Де папка Library', desc: 'Приховані файли й тека ~/Library', url: 'problems.html', icon: '📁', tags: 'library бібліотека приховані файли' },
   { title: 'Клавіші Win і Alt переплутані', desc: 'Windows-клавіатура на Mac', url: 'problems.html', icon: '⌨', tags: 'клавіатура windows alt option command' },
@@ -50,5 +55,8 @@ window.MAC_SEARCH = [
   { title: 'Програма за замовчуванням', desc: 'Як змінити для типу файлів', url: 'problems.html', icon: '⚙', tags: 'за замовчуванням програма файли асоціація' },
   { title: 'Скріншот: де зберігається', desc: 'Куди падають знімки екрана', url: 'problems.html', icon: '📷', tags: 'скріншот зберігається робочий стіл' },
   { title: 'Забув пароль', desc: 'Скидання пароля входу й Apple ID', url: 'problems.html', icon: '🔑', tags: 'пароль скидання apple id recovery' },
-  { title: 'Принтер або Bluetooth не бачить', desc: 'Підключення пристроїв', url: 'problems.html', icon: '🖨', tags: 'принтер bluetooth пристрій підключення' }
+  { title: 'Принтер або Bluetooth не бачить', desc: 'Підключення пристроїв', url: 'problems.html', icon: '🖨', tags: 'принтер bluetooth пристрій підключення' },
+  { title: 'Програма відкривається сама', desc: 'Обʼєкти входу: як прибрати автозапуск', url: 'problems.html#quit-apps', icon: '🚀', tags: 'обʼєкти входу автозапуск login items програма сама відкривається' },
+  { title: 'Як видалити програму', desc: 'Програми → Кошик, без залишків', url: 'problems.html#quit-apps', icon: '🗑', tags: 'видалити програму uninstall кошик applications' },
+  { title: 'Скільки програм тримати відкритими', desc: 'Памʼять, батарея й важкі програми', url: 'problems.html#quit-apps', icon: '⚡', tags: 'памʼять батарея відкриті програми chrome photoshop' }
 ];
